@@ -7,4 +7,7 @@ public interface GenreService {
     List<GenreDto> getAll();
     GenreDto addGenre(GenreDto genreDto);
     GenreDto getById(Long id);
+
+
+
 }
